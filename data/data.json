@@ -1,0 +1,113 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "salida a la granja",
+      "description": "La EPS de la escuela secundaria N14 hizo una Salida a la granja para visitar a los Animales y estudiar sobre eso.",
+      "category": "Salida",
+      "participants": "EPS",
+      "date": "15/01/2024",
+      "image": "images/1.png"
+    },
+    {
+      "id": 2,
+      "title": "Feria de escuelas",
+      "description": "la EPS fue a la feria de escuelas.",
+      "category": "Sali da",
+      "participants": "EPS",
+       "date": "15/02/2024",
+      "image": "images/imagen feria de escuelas.png"
+    },
+    {
+      "id": 3,
+      "title": "Feria del libro",
+      "description": "La EPS fue de visita a la fera del libro para estudiar sobre eso",
+      "category": "salida",
+      "participants": "EPS",
+       "date": "15/03/2024",
+      "image": "images/imagen feria del libro.png"
+    },
+    {
+      "id": 4,
+      "title": "Visita al pozo de banfiel",
+      "description": "La EPS fue de a conocer el pozo de banfiel para saber que se hacia ahi y estudiar sobre eso.",
+      "category": "Visita",
+      "participants": "EPS",
+       "date": "15/04/2024",
+      "image": "images/imagen pozo de banfiel.png"
+    },
+    {
+      "id": 5,
+      "title": "visita a escuela tecnica",
+      "description": "La EPS fue de vista a ua escuela tecnica .",
+      "category": "Visita",
+      "participants": "EPS",
+       "date": "15/05/2024",
+      "image": "images/imagen salida escuela tecnica.png"
+    },
+    {
+      "id": 6,
+      "title": "la EPS visita la cpf",
+      "description": "La EPS conoce la universidad cfp.",
+      "category": "Salida",
+      "participants": "EPS",
+       "date": "15/06/2024",
+      "image": "images/imagen visita cfp.png"
+    },
+    {
+      "id": 7,
+      "title": "Visita a la estacion de clapole",
+      "description": "La EPS visita la estacion de trenes de claypole para ver en que estado esta y poder trabajar sobre eso.",
+      "category": "Visita",
+      "participants": "EPS",
+       "date": "15/07/2024",
+      "image": "images/visita a la estacion de claypole.png"
+    },
+    {
+      "id": 8,
+      "title": "Visita la UNla",
+      "description": "La EPS conoce la universidad UNla .",
+      "category": "salida",
+      "participants": "EPS",
+       "date": "15/08/2024",
+      "image": "images/visita a la UNla.png"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Informática",
+      "description": "prof:Gabriel sosa",
+      "level": 3
+    },
+    {
+      "name": "Lengua",
+      "description": "Prof:cinthia albarracin",
+      "level": 3
+    },
+    {
+      "name": "Matematicas",
+      "description": "Prof:carina ruiz",
+      "level": 2
+    },
+    {
+      "name": "Historia",
+      "description": "Prof:Leandro acuña",
+      "level": 2
+    },
+    {
+      "name": "Naturales",
+      "description": "Prof:Nadia godoy",
+      "level": 2
+    },
+    {
+      "name": "Ingles",
+      "description": "Prof:Nelson",
+      "level": 3
+    },
+    {
+      "name": "Gimnasia",
+      "description": "Prof:Sol",
+      "level": 5
+    }
+  ]
+}
